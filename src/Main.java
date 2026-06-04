@@ -42,11 +42,11 @@ public class Main {
         /// Задача 4
         System.out.println("Задача 4");
         byte age4 = 26;
-        if (age4 >= 2 && age4 <=6)
+        if (age4 >= 2 && age4 <= 6)
         {
             System.out.println("Если возраст человека равен " + age4 + ",то ему нужно ходить в детский сад");
         }
-        if (age4 > 7 && age4 <17)
+        if (age4 >= 7 && age4 <= 17)
         {
             System.out.println("Если возраст человека равен " + age4 + ",то ему нужно ходить в школу");
         }
